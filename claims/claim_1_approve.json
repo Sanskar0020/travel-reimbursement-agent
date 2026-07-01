@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2026-001",
+  "employee_id": "E2001",
+  "employee_name": "Asha Verma",
+  "trip_type": "domestic",
+  "travel_dates": {"start": "2026-06-15", "end": "2026-06-17"},
+  "submission_date": "2026-06-20",
+  "line_items": [
+    {"category": "lodging", "date": "2026-06-15", "amount": 190.00, "vendor": "Holiday Inn", "receipt_attached": true},
+    {"category": "lodging", "date": "2026-06-16", "amount": 190.00, "vendor": "Holiday Inn", "receipt_attached": true},
+    {"category": "meals", "date": "2026-06-15", "amount": 45.00, "vendor": "Cafe Express", "receipt_attached": true},
+    {"category": "meals", "date": "2026-06-16", "amount": 50.00, "vendor": "Bistro 21", "receipt_attached": true},
+    {"category": "local_transport", "date": "2026-06-15", "amount": 20.00, "vendor": "Taxi Co", "receipt_attached": false}
+  ],
+  "notes": "Client onsite visit, pre-approved by manager."
+}

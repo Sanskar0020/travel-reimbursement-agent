@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-2026-002",
+  "employee_id": "E2002",
+  "employee_name": "Rohit Sharma",
+  "trip_type": "domestic",
+  "travel_dates": {"start": "2026-06-18", "end": "2026-06-19"},
+  "submission_date": "2026-06-21",
+  "line_items": [
+    {"category": "lodging", "date": "2026-06-18", "amount": 280.00, "vendor": "Grand Plaza Hotel", "receipt_attached": true},
+    {"category": "meals", "date": "2026-06-18", "amount": 58.00, "vendor": "Steakhouse 9", "receipt_attached": true},
+    {"category": "local_transport", "date": "2026-06-18", "amount": 35.00, "vendor": "City Cabs", "receipt_attached": true}
+  ],
+  "notes": "Conference attendance."
+}

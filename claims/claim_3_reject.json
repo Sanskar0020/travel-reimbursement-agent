@@ -1,0 +1,13 @@
+{
+  "claim_id": "CLM-2026-003",
+  "employee_id": "E2003",
+  "employee_name": "Pooja Iyer",
+  "trip_type": "domestic",
+  "travel_dates": {"start": "2026-04-01", "end": "2026-04-02"},
+  "submission_date": "2026-06-20",
+  "line_items": [
+    {"category": "meals", "date": "2026-04-01", "amount": 30.00, "vendor": "Hotel Bar", "receipt_attached": true, "description": "Dinner with alcohol and mini-bar charges"},
+    {"category": "local_transport", "date": "2026-04-01", "amount": 15.00, "vendor": "Taxi", "receipt_attached": false}
+  ],
+  "notes": "Forgot to submit earlier."
+}

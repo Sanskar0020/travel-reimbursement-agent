@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2026-004",
+  "employee_id": "E2004",
+  "employee_name": "Daniel Cooper",
+  "trip_type": "international",
+  "travel_dates": {"start": "2026-06-01", "end": "2026-06-06"},
+  "submission_date": "2026-06-10",
+  "line_items": [
+    {"category": "lodging", "date": "2026-06-01", "amount": 320.00, "vendor": "Marriott London", "receipt_attached": true},
+    {"category": "lodging", "date": "2026-06-02", "amount": 320.00, "vendor": "Marriott London", "receipt_attached": true},
+    {"category": "lodging", "date": "2026-06-03", "amount": 320.00, "vendor": "Marriott London", "receipt_attached": true},
+    {"category": "airfare", "date": "2026-06-01", "amount": 1200.00, "vendor": "British Airways", "receipt_attached": true},
+    {"category": "meals", "date": "2026-06-01", "amount": 85.00, "vendor": "The Ivy", "receipt_attached": true}
+  ],
+  "notes": "International client summit. Amounts charged in GBP, no conversion note included."
+}

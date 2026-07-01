@@ -1,0 +1,18 @@
+[
+  {
+    "claim_id": "HIST-001",
+    "employee_id": "E1001",
+    "date": "2026-06-10",
+    "category": "lodging",
+    "amount": 180.00,
+    "vendor": "Hilton Downtown"
+  },
+  {
+    "claim_id": "HIST-002",
+    "employee_id": "E1002",
+    "date": "2026-05-22",
+    "category": "meals",
+    "amount": 55.00,
+    "vendor": "Local Diner"
+  }
+]

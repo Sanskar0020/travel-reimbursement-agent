@@ -1,0 +1,12 @@
+{
+  "claim_id": "CLM-2026-005",
+  "employee_id": "E1001",
+  "employee_name": "Neha Kulkarni",
+  "trip_type": "domestic",
+  "travel_dates": {"start": "2026-06-10", "end": "2026-06-10"},
+  "submission_date": "2026-06-15",
+  "line_items": [
+    {"category": "lodging", "date": "2026-06-10", "amount": 185.00, "vendor": "Hilton Downtown", "receipt_attached": true}
+  ],
+  "notes": "Single night stay."
+}

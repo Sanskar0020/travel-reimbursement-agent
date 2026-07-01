@@ -1,0 +1,17 @@
+{
+  "category_limits_per_day": {
+    "lodging": {"domestic": 200, "international": 350},
+    "meals": {"domestic": 60, "international": 90},
+    "local_transport": {"domestic": 40, "international": 60},
+    "airfare": {"domestic": null, "international": null}
+  },
+  "receipt_required_above": 25,
+  "approval_matrix": [
+    {"max_amount": 500, "rule": "auto_approve_if_within_limits"},
+    {"max_amount": 1500, "rule": "partial_approve_excess"},
+    {"max_amount": null, "rule": "manual_review_always"}
+  ],
+  "duplicate_window_pct": 0.10,
+  "claim_submission_deadline_days": 30,
+  "non_reimbursable_keywords": ["mini-bar", "minibar", "alcohol", "entertainment", "personal guest"]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "claim_id": "CLM-2026-001",
+    "decision": "Approve",
+    "approved_amount": 495.00,
+    "deducted_amount": 0,
+    "missing_documents": [],
+    "policy_basis": [
+      "Section 2: all line items within domestic per-day category limits",
+      "Section 3: all items over $25 have receipts attached",
+      "Section 4: total $495 is under $500 auto-approve threshold"
+    ],
+    "confidence": 0.95,
+    "explanation": "All lodging, meals, and transport line items fall within domestic daily limits, required receipts are attached, the claim was submitted within the 30-day window, and the total is under the $500 auto-approval threshold."
+  },
+  {
+    "claim_id": "CLM-2026-002",
+    "decision": "Partial Approve",
+    "approved_amount": 293.00,
+    "deducted_amount": 80.00,
+    "missing_documents": [],
+    "policy_basis": [
+      "Section 2: lodging limit is $200/day domestic, claimed $280 ($80 excess)",
+      "Section 4: total is in the $500-$1500 band, partial approval applies to excess"
+    ],
+    "confidence": 0.88,
+    "explanation": "Meals and transport are within limits and fully receipted, but lodging exceeds the $200/day domestic cap by $80, which is deducted. The remaining $293 is approved."
+  },
+  {
+    "claim_id": "CLM-2026-003",
+    "decision": "Reject",
+    "approved_amount": 0,
+    "deducted_amount": 45.00,
+    "missing_documents": [],
+    "policy_basis": [
+      "Section 7: alcohol/mini-bar charges are non-reimbursable",
+      "Section 1/7: claim submitted 79 days after travel, exceeding the 30-day deadline"
+    ],
+    "confidence": 0.93,
+    "explanation": "The meal line item includes alcohol and mini-bar charges, which are explicitly non-reimbursable, and the entire claim was submitted 79 days after travel completion, well past the 30-day deadline. The claim is rejected outright."
+  },
+  {
+    "claim_id": "CLM-2026-004",
+    "decision": "Manual Review",
+    "approved_amount": 0,
+    "deducted_amount": 0,
+    "missing_documents": ["currency conversion note"],
+    "policy_basis": [
+      "Section 6: international claims missing currency conversion notes require Manual Review",
+      "Section 4: total claim amount exceeds $1500, always routed to Manual Review"
+    ],
+    "confidence": 0.5,
+    "explanation": "This is an international claim totaling over $1500 with no currency conversion note, both of which independently trigger mandatory Manual Review regardless of otherwise-compliant line items."
+  },
+  {
+    "claim_id": "CLM-2026-005",
+    "decision": "Manual Review",
+    "approved_amount": 0,
+    "deducted_amount": 0,
+    "missing_documents": [],
+    "policy_basis": [
+      "Section 5: claim matches a prior claim (HIST-001) on employee, date, category, and amount within 10%"
+    ],
+    "confidence": 0.55,
+    "explanation": "This claim's lodging line item closely matches a previously submitted claim (HIST-001) for the same employee, same date, same category, with an amount within the 10% duplicate threshold. Routed to Manual Review per policy rather than auto-rejected or auto-approved."
+  }
+]
